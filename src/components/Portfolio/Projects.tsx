@@ -50,8 +50,8 @@ const Projects = () => {
         { icon: Users, label: "Practice Sessions", value: "500+" }
       ],
       links: {
-        website: "https://65cc833d0cc2ec8ac4d3cf80--delicate-chimera-0f4997.netlify.app/",
-        github: "https://github.com/Nitinpratap22061/Ai-Interview-System"
+        website: "https://ai-interview-platfrom.vercel.app/",
+        github: "https://github.com/Nitinpratap22061/aiInterviewPlatfrom"
       },
       category: "Full Stack"
     },
